@@ -367,7 +367,7 @@ footer { padding: 48px 0; }
 .benefit-card:hover, .benefit-card:focus-visible { box-shadow: var(--shadow-medium); }
 .benefit-card video { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: var(--surface-page); transition: transform 400ms ease; }
 .benefit-card:hover video, .benefit-card:focus-visible video { transform: scale(1.08); }
-.benefit-card h3 { font-family: var(--font-display); font-size: 18px; line-height: 1.3; margin: 20px 20px 8px; }
+.benefit-card h3 { font-family: var(--font-display); font-size: 18px; line-height: 1.3; margin: 20px 20px 8px; min-height: calc(18px * 1.3 * 2); }
 .benefit-card p { color: var(--ink-soft); font-size: 14px; line-height: 1.6; margin: 0 20px; }
 @media (max-width: 900px) { .benefit-grid { grid-template-columns: 1fr; } }
 
